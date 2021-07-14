@@ -1,3 +1,8 @@
+- Home
+
+     - As an unauthorized user when I land on the homepage. I want to be able to a view a title and a small summary of what the site offers.
+     -  As an authorized user on the homepage, I want to have a button to redirect me to the sign-up page as well as a button to redirect me to the login page. 
+
 - Users
 
   - Sign Up
@@ -33,26 +38,18 @@
     - So that I can test the site's features and functionality without needing to stop and enter credentials.
 
   - Log out
-  - As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
+  - As a logged-in user, I want to log out via an easy-to-find logout button on the navigation bar.
     - While on any page of the site:
     - I can log out of my account and be redirected to a page displaying recent tasks and lists.
       - So that I can easily log out to keep my information secure.
 
 ---
 
-- FauxNotes
+- Dashboard + Portfolio
 
-  - Create Notes
+  - Displaying Portfolio
 
-  - As a logged in user, I want to be able to post new notes.
-
-    - When I'm on the /new/notes page:
-    - I can write and submit a new note.
-      - So that I can organize my notes and books.
-
-  - Displaying Notes
-
-  - As a logged in or logged out user, I want to be able to view a selection of the most recent notes (description of notes).
+  - As a logged-in user, I want to be able to view a selection of the most recent notes (description of notes).
 
     - When I'm on the /notes page:
     - I can view the notes container in the owner book.
