@@ -1,6 +1,6 @@
 - Home
 
-     - As an unauthorized user when I land on the homepage. I want to be able to a view a title and a small summary of what the site offers.
+     - As an unauthorized user when I land on the homepage. I want to be able to view a title and a small summary of what the site offers.
      -  As an authorized user on the homepage, I want to have a button to redirect me to the sign-up page as well as a button to redirect me to the login page. 
 
 - Users
@@ -48,72 +48,29 @@
 - Dashboard + Portfolio
 
   - Displaying Portfolio
+  
+ 
+  - As a logged-in user, I want to be able to view a summary of my portfolio details and my watchlist.
+  - As a logged-in user, I want to be able to click on stocks displayed on my dashboard to be redirected to the specific stocks detail page.
 
-  - As a logged-in user, I want to be able to view a selection of the most recent notes (description of notes).
 
-    - When I'm on the /notes page:
-    - I can view the notes container in the owner book.
-      - So that I can create and read notes.
+- Asset/Stock Detail
 
-  - Updating notes
+  - All users can view a stock details page but only a logged-in user can utilize the watchlist button, buy button or sell button on this stock. 
+  - Stock details are comprised of: 
+     - Price history of stock is displayed as a graph.
+     - The CEO of the company.
+     - Year the company was founded.
+     - Total amount of shares/available shares.
+     - Short description of the company
 
-  - As a logged in user, I want to be able to edit my notes by clicking an Edit button associated with description appear.
+- Watchlist
+     - As a logged-in user, I want to able to add and remove a stock from my watchlist. 
+     - As a logged-in user, I want to able to add and remove a stock to my watchlist from the stock details page by clicking on the watchlist button.
 
-    - When I'm on the /notes, /notes/:id, or /users/:id/notes pages:
-    - I can click "Edit" to make permanent changes to notes I have created.
-      - So that I can fix any errors I make in my notes.
+-Asset/Stock Search
+     - As a logged-in user, I want to able to find a stock in the search bar with the company ticker or name 
 
-  - Deleting Tasks
+- Demo Button
 
-  - As a logged in user, I want to be able to delete my notes by clicking a Delete button associated with the notes anywhere that notes appear.
-    - When I'm on the /notes, /notes/:id, or /users/:id/notes pages:
-    - I can click "Delete" to permanently delete notes I have created.
-
-- FauxBooks
-
-  - Create Books
-
-  - As a logged in user, I want to be able to post new books.
-
-    - When I'm on the /new-books page:
-    - I can write and submit a new book.
-      - So that I can organize my books.
-
-  - Displaying Books
-
-  - As a logged in or logged out user, I want to be able to view a selection of the most recent books.
-
-    - When I'm on the /bookspage:
-    - I can view the ten most recently posted books.
-      - So that I can create and new books.
-
-  - Updating Lists
-
-  - As a logged in user, I want to be able to edit my books by clicking an Edit button associated with the book.
-
-    - When I'm on the /books, /books/:id, or /users/:id/bookspages:
-    - I can click "Edit" to make permanent changes to books I have created.
-      - So that I can fix any errors I make in my books.
-
-  - Deleting List
-
-  - As a logged in user, I want to be able to delete my lists by clicking a Delete button associated with the notes anywhere that note appear.
-    - When I'm on the /books, /books/:id, or /users/:id/books pages:
-    - I can click "Delete" to permanently delete books I have created.
-  - As a logged in user, if I delete an incomplete book, I want to be informed.
-
-  - List Summary
-
-  - As a logged in user, I want to be able to view a detailed summary of the number of books on a list.
-
-  - Demo Button
-
-    - As a demo user, I want to have full access to the functionalities to demo test.
-      - When I'm on the appropriate route:
-        - I want to be able to:
-          - create notes
-          - create books
-          - delete notes and books
-          - search through my books
-          - filter the search results
-          - see a summary of my books
+    - As a demo user, I want to have full access to the functionalities like a logged-in user
