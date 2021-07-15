@@ -1,8 +1,8 @@
 * API ROUTES
    * This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
-> *      Nav Bar
-> *      Main Component
-> *      Footer
+1.       Nav Bar
+2.       Main Component
+3.       Footer
     * Homepage
         - Any user can view a summary of this application, sign up, or log in.
             - `GET '/'`
