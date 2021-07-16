@@ -1,1 +1,3 @@
+![](https://github.com/justinycho-business/Robinhood-clone/blob/841b36f9cc1ecd895f126c8947440a118bd9786c/images/wireframes/robinhoodclone_dashboard.png)
+![](https://github.com/justinycho-business/Robinhood-clone/blob/841b36f9cc1ecd895f126c8947440a118bd9786c/images/wireframes/ticker_wireframe.png)
 ![](https://github.com/justinycho-business/Robinhood-clone/blob/841b36f9cc1ecd895f126c8947440a118bd9786c/images/wireframes/buy_sell_page.png)
