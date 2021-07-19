@@ -7,8 +7,8 @@ Table users {
   last_name varchar
   email varchar
   hashedPassword varchar
-  portfolio_value float
-  buying_power float
+  portfolio_value numeric
+  buying_power numeric
   session_token varchar [increment]
   createdAt timestamp
   updatedAt timestamp
