@@ -1,3 +1,4 @@
+
 https://dbdiagram.io/d/60d04aab0c1ff875fcd5b846
 
 // Creating tables 
@@ -53,6 +54,10 @@ buy_sell boolean
 // Ref: notebook.id < notes.notebookId
 
 // transactions to company
+Ref: transactions.company_id - companies.id
 // wathlist to company
+Ref: watchlists.company_id - companies.id
 // transaction to userId
+Ref: transactions.user_id > users.id
 // user to watchlist
+Ref: watchlists.user_id > users.id
